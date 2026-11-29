@@ -4,6 +4,9 @@ body {
 	font-family: Arial, sans-serif;
 }
 h2 {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
 	background-color: grey;
 	font-size: 25px;
 	padding: 10px;
