@@ -1,6 +1,7 @@
 const search_input = document.getElementById("search");
 const search_form = document.querySelector("search_form");
 const item_list = document.getElementById("task-list");
+const items = ["Basketball", "Shoes", "Water", "Bag", "Ball"];
 
 
 function add_task() {
