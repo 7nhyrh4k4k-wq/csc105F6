@@ -10,16 +10,16 @@ function add_task() {
   complete_button.addEventListener("click", function() {
     new_task.classList,toggle("completed");
   });
-  let remove_button = document.createElement("button");
-  remove_button.innerText = "Remove";
-  remove_button.addEventListener("click", function() {
-    new_task.remove();
-  });
   new_task.appendChild(complete_button);
   new_task.appendChild(remove_button);
   task_list.appendChild(new_task);
   task_input.valuie = "";
 }
+ let remove_button = document.createElement("button");
+  remove_button.innerText = "Remove";
+  remove_button.addEventListener("click", function() {
+    new_task.remove();
+  });
 task_button.addEventListener("click", add_task);
 task_input.addEventListener("keydown", function(e) {
   if (e.key === "Enter") {
