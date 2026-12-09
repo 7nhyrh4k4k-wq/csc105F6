@@ -1,6 +1,6 @@
-const task_input = document.getElementById("new-task");
-const task_button = document.querySelector("button");
-const task_list = document.getElementById("task-list");
+const search_input = document.getElementById("search");
+const search_form = document.querySelector("search_form");
+const item_list = document.getElementById("task-list");
 
 
 function add_task() {
