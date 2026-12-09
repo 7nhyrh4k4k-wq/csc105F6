@@ -16,9 +16,12 @@ display_items();
 
 function search_items() {
     let searched_string = search_input.value;
-    if (element_text.toLowerCase().includes(searched_string.toLowerCase())) {
-    new_item.classlist.remove("hidden");
-    new_item.classlist.add("hidden");
+    for (let i = 0; i < items.length; i++) {
+        new item.innerText = items[i];
+        let element_text = item_list.children[i];
+        if (element_text.toLowerCase().includes(searched_string.toLowerCase())) {
+            new_item.classList.remove("hidden");
+            new_item.classList.add("hidden");
     }
 }
 
