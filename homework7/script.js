@@ -41,6 +41,21 @@ function display_items () {
         item_list.appendChild(new_item);
   }
 
+display_items();
+
+function search_items() {
+    let searched_string = search_input.value;
+    
+}
+
+if (element_text.toLowerCase().includes(searched_string.toLowerCase())) {
+    new_item.classlist.remove("hidden");
+    new_item.classlist.add("hidden");
+}
+
+event.preventDefault();
+
+
 
 
 
