@@ -1,5 +1,5 @@
 const search_input = document.getElementById("search");
-const search_form = document.querySelector("search_form");
+const search_form = document.querySelector("#search_form");
 const item_list = document.getElementById("task-list");
 const items = ["Basketball", "Shoes", "Water", "Bag", "Ball"];
 
@@ -34,9 +34,8 @@ task_input.addEventListener("keydown", function(e) {
 });
 
 function display_items () {
-}
     for (let i = 0; i < items.length; i++) {
-        let new_item = document.createElement(li");
+        let new_item = document.createElement("li");
         new_item.innerText = items[i];
         item_list.appendChild(new_item);
   }
