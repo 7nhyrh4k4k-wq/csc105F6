@@ -32,3 +32,19 @@ task_input.addEventListener("keydown", function(e) {
         task_button.click();
     }
 });
+
+function display_items () {
+}
+    for (let i = 0; i < items.length; i++) {
+        let new_item = document.createElement(li");
+        new_item.innerText = items[i];
+        item_list.appendChild(new_item);
+  }
+
+
+
+
+
+
+
+
