@@ -17,19 +17,18 @@ display_items();
 function search_items() {
     let searched_string = search_input.value;
     for (let i = 0; i < items.length; i++) {
-        new item.innerText = items[i];
-        let element_text = item_list.children[i];
+        let element_text = item_list.children[i].innerText;
         if (element_text.toLowerCase().includes(searched_string.toLowerCase())) {
-            new_item.classList.remove("hidden");
-            new_item.classList.add("hidden");
+                item_list.children[i].classList.remove("hidden");
+} else {
+    item_list.children[i].classList.add("hidden");
+        }   
     }
 }
 
-event.preventDefault();
+search_form.addEventListener("submit", function(event) {
 
-
-
-
+});
 
 
 
