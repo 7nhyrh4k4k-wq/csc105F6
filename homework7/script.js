@@ -27,7 +27,8 @@ function search_items() {
 }
 
 search_form.addEventListener("submit", function(event) {
-
+    event.preventDefault();
+    search_items();
 });
 
 
