@@ -10,7 +10,7 @@ function display_items () {
         new_item.innerText = items[i];
         item_list.appendChild(new_item);
     }
-  }
+}
 
 display_items();
 
