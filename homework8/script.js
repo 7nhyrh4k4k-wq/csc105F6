@@ -26,12 +26,12 @@ function validate_form() {
         error_message.innerText = "Please include first and last name";
         return false;
     }
-    if (!email.input. checkValdity()) {
+    if (!email_input. checkValdity()) {
         error_message.innerText = "Please enter a valid email address";
         return false;
     }
     if (message.length > 300) {
-        error_message.innerText = "Message cannon be longer than 300 characters";
+        error_message.innerText = "Message cannot be longer than 300 characters";
         return false;
     }
     return true;
@@ -39,7 +39,9 @@ function validate_form() {
 
 message_form.addEventListener("submit", function(event) {
     event.preventDefault();
-    validate_form();
+    if (validate_form()) {
+        error_message.innerText = " Your message is ready to send!";
+    }
 });
 
 
