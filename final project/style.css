@@ -23,3 +23,32 @@ nav a {
   text-decoration: none;
   margin: 15px;
 }
+
+main {
+  background-color: white;
+  margin: 20px;
+  padding: 20px;
+}
+
+h2 {
+  color: darkblue;
+  text-align: center;
+}
+
+h3 {
+  color: darkblue;
+}
+
+img {
+  width: 100%;
+  max-width: 600px;
+  display: block;
+  margin: 20px auto;
+}
+
+footer {
+  background-color: darkblue;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
