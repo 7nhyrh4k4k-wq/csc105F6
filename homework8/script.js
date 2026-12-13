@@ -26,7 +26,7 @@ function validate_form() {
         error_message.innerText = "Please include first and last name";
         return false;
     }
-    if (!email_input. checkValdity()) {
+    if (!email_input.checkValidity()) {
         error_message.innerText = "Please enter a valid email address";
         return false;
     }
